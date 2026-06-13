@@ -25,3 +25,14 @@ This project is created for practicing Git and GitHub commands through a simple 
 - Python
 - Git
 - GitHub
+
+## How to Run
+Run the following command from the project root folder:
+```bash
+python src/main.py
+
+
+Commit:
+```bash
+git add README.md
+git commit -m "Add project usage instructions"
