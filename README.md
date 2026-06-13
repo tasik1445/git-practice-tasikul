@@ -2,18 +2,26 @@
 
 ## Student Information
 
-**Name:** Tasikul Islam Tasik
-**GitHub Username:** tasik1445 
+| Field | Information |
+|---|---|
+| Name | Tasikul Islam |
+| GitHub Username | tasikul1445 |
 
-## Project Description
+## Project Overview
 
-This project is created for practicing Git and GitHub commands.
+This project is created for practicing Git and GitHub commands through a simple Python calculator program.
 
 ## Features
 
-- Git repository initialization
+- Local Git repository setup
 - Multiple commits
 - Branch creation
 - Branch merging
-- GitHub remote push
-- Basic calculator program using Python
+- GitHub remote connection
+- Basic calculator functions
+
+## Technologies Used
+
+- Python
+- Git
+- GitHub
